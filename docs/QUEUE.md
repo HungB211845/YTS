@@ -1,0 +1,1 @@
+Quy ước stream name, group name, message schema, retry strategy, idempotency key, và TTL job logs (ví dụ 7–30 ngày).

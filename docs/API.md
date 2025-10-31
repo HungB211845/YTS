@@ -1,0 +1,1 @@
+Định nghĩa đầy đủ request/response JSON, error mẫu, pagination, filter theo platform, và policy bảo mật (API key/JWT nếu cần).

@@ -1,0 +1,1 @@
+Schema bảng `videos`, `channels`, `jobs`. Layout S3. Chính sách lifecycle (auto-delete temp, move Glacier/Nearline nếu cần).

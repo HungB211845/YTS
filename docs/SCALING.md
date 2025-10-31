@@ -1,0 +1,1 @@
+Tối ưu concurrency theo domain; proxy rotation; headless fallback; cache DNS; pre-signed URL cho client.

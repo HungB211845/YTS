@@ -1,0 +1,1 @@
+Hướng dẫn chạy bằng Docker Compose; notes cho k8s (HPA workers theo CPU+network), secrets, backup.

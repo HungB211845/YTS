@@ -1,0 +1,11 @@
+[project]
+name = "worker-engine"
+version = "0.1.0"
+dependencies = [
+  "yt-dlp>=2024.10",
+  "redis>=5.0.0",
+  "boto3>=1.34",
+  "pydantic>=2",
+  "tenacity>=9",
+  "setuptools",
+]

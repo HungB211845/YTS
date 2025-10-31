@@ -1,0 +1,1 @@
+Bao gồm 3 sequence chính: `Channel Sync`, `Single URL Download`, `Worker Failure & Reassign`. Mỗi sequence có các bước numbered cùng event/stream tương ứng.
